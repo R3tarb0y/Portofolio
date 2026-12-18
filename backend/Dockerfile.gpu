@@ -1,0 +1,20 @@
+# CUDA/PyTorch base image; verify chosen Runpod GPU supports the CUDA driver combination.
+# For YOLO segmentation with real finetuned weights, mount or provision /models/best.pt.
+FROM pytorch/pytorch:2.5.1-cuda12.4-cudnn9-runtime
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PORT=8000 YOLO_WEIGHTS=/models/best.pt
+WORKDIR /srv
+RUN apt-get update && apt-get install -y --no-install-recommends libgl1 libglib2.0-0 && rm -rf /var/lib/apt/lists/*
+COPY requirements-core.txt requirements-yolo.txt ./
+RUN pip install --no-cache-dir -r requirements-core.txt -r requirements-yolo.txt
+COPY app.py ./app.py
+# Optional: bundle the EXISTING public trained YOLO best.pt from the owner's GitHub repo.
+# Only enable after reviewing the source and trusting the serialized PyTorch checkpoint.
+ARG BUNDLE_PUBLIC_YOLO=0
+RUN mkdir -p /models && if [ "$BUNDLE_PUBLIC_YOLO" = "1" ]; then \
+    python -c "import urllib.request; urllib.request.urlretrieve('https://raw.githubusercontent.com/R3tarb0y/DeepLearning/main/runs/segmentation_90_images_yolo_best/weights/best.pt','/models/best.pt')"; \
+    fi
+RUN useradd -u 10001 -m modeluser && mkdir -p /models && chown -R modeluser:modeluser /srv /models
+USER modeluser
+EXPOSE 8000
+# Runpod Load Balancer can use /ping as health check; HTTPS provided by host.
+CMD ["uvicorn","app:app","--host","0.0.0.0","--port","8000","--workers","1"]

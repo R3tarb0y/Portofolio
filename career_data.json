@@ -1,0 +1,60 @@
+{
+  "source": "Public LinkedIn profile of Muhammad Reza Putra Anisi, accessed October 2026. Periods and job titles verified; descriptions intentionally high-level until author confirms responsibilities.",
+  "linkedin": "https://www.linkedin.com/in/muhammad-reza-putra-anisi-304b671ba/",
+  "roles": [
+    {
+      "id": "pertamina",
+      "number": "01",
+      "stage": "THE FOUNDATION",
+      "company": "PT Pertamina Lubricants",
+      "company_short": "PERTAMINA LUBRICANTS",
+      "role": "Junior Web Developer",
+      "title_intro": "Junior",
+      "title_emphasis": "Web Developer",
+      "date": "SEP 2023 — FEB 2024",
+      "start": "2023-09",
+      "end": "2024-02",
+      "city": "NORTH JAKARTA, INDONESIA",
+      "description": "The first professional chapter — moving from learning to building. A foundation in web application development and the discipline of turning real operational needs into clear digital experiences.",
+      "tags": ["WEB DEVELOPMENT", "APPLICATIONS", "DATABASES"],
+      "related_project": "lubricant-inventory",
+      "related_label": "EXPLORE A RELATED WEB PROJECT"
+    },
+    {
+      "id": "asian-agri",
+      "number": "02",
+      "stage": "FROM CODE TO INSIGHT",
+      "company": "Asian Agri",
+      "company_short": "ASIAN AGRI",
+      "role": "Officer Business Intelligence Analyst",
+      "title_intro": "Officer Business Intelligence",
+      "title_emphasis": "Analyst",
+      "date": "NOV 2024 — JAN 2026",
+      "start": "2024-11",
+      "end": "2026-01",
+      "city": "MEDAN, INDONESIA",
+      "description": "A transition toward business intelligence — connecting the world of software with the world of information, analysis, and more informed operational decisions.",
+      "tags": ["BUSINESS INTELLIGENCE", "DATA ANALYTICS", "VISUALIZATION"],
+      "related_project": null,
+      "related_label": null
+    },
+    {
+      "id": "dsn",
+      "number": "03",
+      "stage": "APPLIED INTELLIGENCE",
+      "company": "PT Dharma Satya Nusantara Tbk",
+      "company_short": "DHARMA SATYA NUSANTARA",
+      "role": "AI Business Analyst",
+      "title_intro": "AI Business",
+      "title_emphasis": "Analyst",
+      "date": "FEB 2026 — PRESENT",
+      "start": "2026-02",
+      "end": null,
+      "city": "EAST JAKARTA, INDONESIA",
+      "description": "Today, the journey reaches the intersection of business, data and AI. Exploring how Python, SQL, data visualization and applied intelligence can help translate complex questions into useful insights.",
+      "tags": ["APPLIED AI", "PYTHON & SQL", "DATA INTELLIGENCE"],
+      "related_project": null,
+      "related_label": null
+    }
+  ]
+}

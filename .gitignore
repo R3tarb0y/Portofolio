@@ -1,0 +1,30 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.vercel/
+node_modules/
+.env
+.env.*
+*.log
+# Python build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Exclude local trained weights and corpora
+backend/models/
+# Keep safe configuration template while ignoring actual .env files
+!.env.example
+!backend/.env.example
+# V5: hosted ML artifacts and service secrets
+**/.env
+**/.env.local
+**/models/
+**/*.pt
+**/*.pth
+**/*.keras
+**/*.joblib
+**/*.pkl
+**/uploads/
+# Cloned application repos for local deployment work
+hosted-apps/

@@ -1,0 +1,4 @@
+const $=s=>document.querySelector(s);const moves=['rock','paper','scissors'],icons={rock:'✊',paper:'✋',scissors:'✌️'};const score={wins:0,ties:0,losses:0};
+function paint(){Object.keys(score).forEach(k=>$('#'+k).textContent=score[k])}
+document.querySelectorAll('[data-move]').forEach(b=>b.onclick=()=>{const you=b.dataset.move,cpu=moves[Math.floor(Math.random()*3)];const result=you===cpu?'ties':(you==='rock'&&cpu==='scissors'||you==='paper'&&cpu==='rock'||you==='scissors'&&cpu==='paper')?'wins':'losses';score[result]++;$('#result').textContent=result==='wins'?'You win!':result==='losses'?'Computer wins':'Draw!';$('#duel').textContent=`YOU ${icons[you]} (${you})  ·  ${icons[cpu]} (${cpu}) CPU`;paint()});
+$('#reset').onclick=()=>{Object.keys(score).forEach(k=>score[k]=0);paint();$('#result').textContent='Choose your move';$('#duel').textContent='Your choice  ·  CPU choice'};
