@@ -36,14 +36,12 @@ git commit -m "chore: set live site domain"
 git push
 ```
 
-**Website akan hidup tanpa perlu GPU.** Semua enam preview browser V4/V5 bisa diklik secara publik setelah website tersebut berhasil deploy; halaman proyek/karier/wormhole juga tersedia.
+**Website akan hidup tanpa perlu GPU.** Semua empat preview browser V4/V5 bisa diklik secara publik setelah website tersebut berhasil deploy; halaman proyek/karier/wormhole juga tersedia.
 
 ## Bagian B — Hosting aplikasi web ASLI, bukan preview (satu kali untuk masing-masing)
 
 Repositori asal:
 - `https://github.com/R3tarb0y/Drone-Operation`
-- `https://github.com/R3tarb0y/OC-Jaya`
-- `https://github.com/R3tarb0y/pertamina-lube-app`
 
 **Penting:** mereka berbasis Laravel/PHP, jadi **jangan** hanya mengunggah source Laravel ke Vercel static. Dockerfile di `deploy/laravel/` adalah template runtime PHP/Apache yang perlu diuji terhadap masing-masing proyek. Penyesuaian kode, versi PHP/Node, migrasi SQL, seeders, paket frontend, dan izin file mungkin diperlukan.
 
@@ -53,7 +51,7 @@ Repositori asal:
 powershell -ExecutionPolicy Bypass -File .\scripts\prepare_laravel_apps.ps1
 ```
 
-Hasil: `hosted-apps/Drone-Operation`, `hosted-apps/OC-Jaya`, `hosted-apps/pertamina-lube-app` masing-masing mendapatkan template `Dockerfile`, `.dockerignore`, `railway.toml` tanpa menimpa file yang sudah ada.
+Hasil: `hosted-apps/Drone-Operation` mendapatkan template `Dockerfile`, `.dockerignore`, `railway.toml` tanpa menimpa file yang sudah ada.
 
 2. **Audit repo satu per satu**: cek `.env`, credentials, debug log, route tanpa `auth` untuk update data, migrasi, seeders, database dan file publik. Gunakan dataset baru sintetis. Jangan sambungkan database perusahaan. Pastikan password demo dan role admin dibatasi; login umum jangan mengizinkan penghapusan data yang berdampak ke pengguna lain.
 3. Tambahkan route liveness sederhana di `routes/web.php` agar Railway mendapatkan 2xx:
@@ -98,8 +96,6 @@ py -c "import base64,secrets; print('base64:'+base64.b64encode(secrets.token_byt
 ```js
 export const appDeployments = Object.freeze({
   'drone-operations': 'https://URL-DRONE-YANG-SUDAH-DITEST',
-  'procurement-platform': 'https://URL-OC-JAYA-YANG-SUDAH-DITEST',
-  'lubricant-inventory': 'https://URL-LUBE-YANG-SUDAH-DITEST',
   'product-api-explorer': null,
   'tic-tac-toe': null,
   'rock-paper-scissors': null,
@@ -196,7 +192,7 @@ export const modelGatewayUrl = 'https://REAL-GATEWAY-DOMAIN';
 
 ## Yang dapat dan belum dapat dilakukan pada ZIP ini
 
-**Ada sekarang:** source portofolio lengkap yang bisa di-deploy statis, enam preview interaktif, kode worker model FastAPI, dua Dockerfile model CPU/GPU, gateway API server, template deployment untuk tiga repository Laravel, script Windows mempersiapkan source asli, dan wiring frontend untuk URL hosting yang telah terverifikasi.
+**Ada sekarang:** source portofolio lengkap yang bisa di-deploy statis, empat preview interaktif, kode worker model FastAPI, dua Dockerfile model CPU/GPU, gateway API server, template deployment untuk Drone Operations, script Windows mempersiapkan source asli, dan wiring frontend untuk URL hosting yang telah terverifikasi.
 
 **Masih perlu konfigurasi pengguna/penyesuaian:** akun dan akses billing Vercel/Railway/Runpod, menyiapkan database demo, pemeriksaan model/bobot, autentikasi aplikasi dan seed demo, membangun Docker yang cocok untuk setiap codebase, menambahkan URL asli, pengujian beban dan izin publikasi kode/data.
 
@@ -205,7 +201,7 @@ export const modelGatewayUrl = 'https://REAL-GATEWAY-DOMAIN';
 Setelah semua server memiliki domain HTTPS **nyata**, jalankan (ganti dengan URL faktual):
 
 ```powershell
-py scripts\verify_deployments.py --portfolio https://URL-VERCEL-ASLI --gateway https://URL-GATEWAY-ASLI --app https://URL-DRONE-ASLI --app https://URL-OC-JAYA-ASLI
+py scripts\verify_deployments.py --portfolio https://URL-VERCEL-ASLI --gateway https://URL-GATEWAY-ASLI --app https://URL-DRONE-ASLI
 ```
 
 Skrip hanya memeriksa keterjangkauan dan respons kesehatan/halaman, **bukan** menilai keakuratan YOLO atau menguji izin akses aplikasi. Pengujian inference dengan sampel, workflow database dan mobile browser tetap perlu dilakukan.

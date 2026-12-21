@@ -40,34 +40,8 @@ export const projects = [
     highlights: [{value:'04+',label:'CORE WORKFLOWS'},{value:'PHP',label:'APPLICATION STACK'},{value:'WEB',label:'DELIVERY'}]
   },
   {
-    slug: 'procurement-platform', name: 'Procurement & Inventory', short: 'A procurement, purchase order, and inventory management application built with Laravel.',
-    kicker: 'BUSINESS APPLICATIONS', type: 'systems', theme: 'emerald', number: '04', symbol: '▦',
-    tagline: 'Clarity across the supply flow.',
-    intro: 'A business-oriented web platform for managing purchase orders, inventory records, and goods entering or leaving stock.',
-    problem: 'Procurement and stock processes require consistent records to reduce manual tracking and connect related transactions.',
-    solution: 'Organized purchasing and stock-management workflows through Laravel controllers, CRUD resources, and operational pages.',
-    features: ['Purchase order management routes', 'Product and category records', 'Incoming and outgoing goods tracking', 'Inventory views and printable barcode route'],
-    stack: ['Laravel', 'PHP', 'MySQL', 'Inventory Systems'],
-    note: 'The name is a portfolio presentation title. It does not change the original OC-Jaya repository.',
-    github: 'https://github.com/R3tarb0y/OC-Jaya', demo: null,
-    highlights: [{value:'PO',label:'PROCUREMENT'},{value:'CRUD',label:'RECORD MANAGEMENT'},{value:'STOCK',label:'MOVEMENT TRACKING'}]
-  },
-  {
-    slug: 'lubricant-inventory', name: 'Lubricant Inventory', short: 'Inventory and oil-management workflows with reporting and barcode handling.',
-    kicker: 'INDUSTRIAL SOFTWARE', type: 'systems', theme: 'amber', number: '05', symbol: '◈',
-    tagline: 'Better control of physical assets.',
-    intro: 'A Laravel-based oil and inventory application with operational reporting and asset-facing workflows.',
-    problem: 'Physical stock and inspection-related records are difficult to maintain without searchable inventory and clear export paths.',
-    solution: 'Implemented structured oil and inventory controllers with CRUD operations, CSV/PDF export routes, and barcode-related functionality.',
-    features: ['Oil records and management pages', 'Inventory CRUD', 'CSV and PDF export routes', 'Barcode printing routes'],
-    stack: ['Laravel', 'PHP', 'Inventory', 'Reporting'],
-    note: 'This repository shares concepts with oil-clinic. For the final portfolio, confirm whether the projects are separate products or iterations.',
-    github: 'https://github.com/R3tarb0y/pertamina-lube-app', demo: null,
-    highlights: [{value:'PDF',label:'REPORT OUTPUT'},{value:'CSV',label:'DATA EXPORT'},{value:'WEB',label:'APPLICATION'}]
-  },
-  {
     slug: 'food-classifier', playground: 'food', name: 'Indonesian Food Classifier', short: 'A computer vision study using a Keras classification model and training logs.',
-    kicker: 'MACHINE LEARNING · EXPERIMENT', type: 'ai', theme: 'rose', number: '06', symbol: '✧',
+    kicker: 'MACHINE LEARNING · EXPERIMENT', type: 'ai', theme: 'rose', number: '04', symbol: '✧',
     tagline: 'Learning patterns through images.',
     intro: 'An image-classification experiment exploring Indonesian food recognition with Keras and a notebook-driven research process.',
     problem: 'Visual classification models require documented datasets, training behavior, and evaluation before they are useful outside a notebook.',
@@ -80,7 +54,7 @@ export const projects = [
   },
   {
     slug: 'basketball-prediction', playground: 'basketball', name: 'Basketball Prediction Research', short: 'A notebook-based exploration of IBL basketball prediction data.',
-    kicker: 'DATA SCIENCE · EXPLORATION', type: 'explorations', theme: 'indigo', number: '07', symbol: '◉',
+    kicker: 'DATA SCIENCE · EXPLORATION', type: 'explorations', theme: 'indigo', number: '05', symbol: '◉',
     tagline: 'Finding signals in sports data.',
     intro: 'A data science notebook project focused on prediction-oriented analysis for Indonesian basketball.',
     problem: 'Sports results contain many variables, and useful prediction requires careful data preparation and evaluation.',
@@ -93,7 +67,7 @@ export const projects = [
   },
   {
     slug: 'product-api-explorer', name: 'Product API Explorer', short: 'A simple frontend exercise rendering product information from a public REST API.',
-    kicker: 'FRONTEND · EXPLORATION', type: 'explorations', theme: 'blue', number: '08', symbol: '◇',
+    kicker: 'FRONTEND · EXPLORATION', type: 'explorations', theme: 'blue', number: '06', symbol: '◇',
     tagline: 'Small experiments. Strong foundations.',
     intro: 'A focused frontend exercise in fetching and rendering external product records using vanilla JavaScript.',
     problem: 'A useful web interface needs to transform JSON data into understandable content.',

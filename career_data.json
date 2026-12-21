@@ -16,9 +16,7 @@
       "end": "2024-02",
       "city": "NORTH JAKARTA, INDONESIA",
       "description": "The first professional chapter — moving from learning to building. A foundation in web application development and the discipline of turning real operational needs into clear digital experiences.",
-      "tags": ["WEB DEVELOPMENT", "APPLICATIONS", "DATABASES"],
-      "related_project": "lubricant-inventory",
-      "related_label": "EXPLORE A RELATED WEB PROJECT"
+      "tags": ["WEB DEVELOPMENT", "APPLICATIONS", "DATABASES"]
     },
     {
       "id": "asian-agri",

@@ -12,8 +12,6 @@ DATA = [
     ('visionseg-lab', 'VisionSeg Lab', 'A YOLO and U-Net image-segmentation research pipeline.'),
     ('semantic-search', 'Semantic Quran Search', 'TF-IDF and IndoBERT retrieval research.'),
     ('drone-operations', 'Drone Operations', 'Asset, stock, approval and budget management.'),
-    ('procurement-platform', 'Procurement & Inventory', 'Laravel procurement and inventory management.'),
-    ('lubricant-inventory', 'Lubricant Inventory', 'Oil and inventory management workflows.'),
     ('food-classifier', 'Indonesian Food Classifier', 'A Keras computer-vision experiment.'),
     ('basketball-prediction', 'Basketball Prediction Research', 'An IBL data science notebook study.'),
     ('product-api-explorer', 'Product API Explorer', 'A frontend REST API data explorer.'),

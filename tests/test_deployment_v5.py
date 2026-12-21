@@ -51,7 +51,7 @@ class DeploymentTests(unittest.TestCase):
 
     def test_public_config_has_no_fake_deployments_or_secrets(self):
         text=(ROOT/'public/assets/deployment-config.js').read_text()
-        self.assertEqual(text.count(': null'),6)
+        self.assertEqual(text.count(': null'),4)
         self.assertNotIn('sk-',text)
         self.assertIn('appDeployments',text)
         self.assertIn('modelGatewayUrl = null',text)

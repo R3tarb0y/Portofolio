@@ -4,8 +4,6 @@
  */
 export const appDeployments = Object.freeze({
   'drone-operations': null,
-  'procurement-platform': null,
-  'lubricant-inventory': null,
   'product-api-explorer': null,
   'tic-tac-toe': null,
   'rock-paper-scissors': null,

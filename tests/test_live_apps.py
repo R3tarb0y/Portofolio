@@ -1,4 +1,4 @@
-"""Independent regression checks for six frontend web demonstrations."""
+"""Independent regression checks for four frontend web demonstrations."""
 import json
 import re
 import unittest
@@ -7,7 +7,7 @@ from html.parser import HTMLParser
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / 'public'
-SLUGS = ['drone-operations', 'procurement-platform', 'lubricant-inventory', 'product-api-explorer', 'tic-tac-toe', 'rock-paper-scissors']
+SLUGS = ['drone-operations', 'product-api-explorer', 'tic-tac-toe', 'rock-paper-scissors']
 
 class CheckAssets(HTMLParser):
     def __init__(self): super().__init__(); self.refs=[]
@@ -17,13 +17,14 @@ class CheckAssets(HTMLParser):
         if tag == 'link' and d.get('rel') in ('stylesheet','icon'): self.refs.append(d['href'])
 
 class LiveAppTests(unittest.TestCase):
-    def test_six_live_preview_routes_exist(self):
+    def test_four_live_preview_routes_exist(self):
         data=(PUBLIC/'assets/live-apps.js').read_text(encoding='utf8')
+        self.assertEqual(set(SLUGS), {p.parent.name for p in (PUBLIC/'apps').glob('*/index.html')})
         for slug in SLUGS:
             self.assertIn(f"id:'{slug}'",data)
             self.assertTrue((PUBLIC/'apps'/slug/'index.html').exists())
-        self.assertEqual(data.count('liveUrl:appDeployments['),6, 'Each original app URL must use verified deployment config')
-        self.assertEqual(data.count('https://github.com/R3tarb0y/'),6)
+        self.assertEqual(data.count('liveUrl:appDeployments['),4, 'Each original app URL must use verified deployment config')
+        self.assertEqual(data.count('https://github.com/R3tarb0y/'),4)
 
     def test_files_referenced_by_each_page(self):
         pages=[PUBLIC/'live-apps/index.html',*(PUBLIC/'apps').glob('*/index.html')]

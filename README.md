@@ -6,17 +6,15 @@ See [`DEPLOY_V5_LANGKAH_DEMI_LANGKAH.md`](DEPLOY_V5_LANGKAH_DEMI_LANGKAH.md) for
 
 Personal engineering portfolio for **Muhammad Reza Putra Anisi** · [GitHub](https://github.com/R3tarb0y) · [LinkedIn](https://www.linkedin.com/in/muhammad-reza-putra-anisi-304b671ba/)
 
-A cinematic static website with personal story, career timeline, eight GitHub project case studies, wormhole navigation, **six interactive web-application previews**, and **four browser-based AI/data playground experiments**.
+A cinematic static website with personal story, career timeline, six GitHub project case studies, wormhole navigation, **four interactive web-application previews**, and **four browser-based AI/data playground experiments**.
 
 ## New in V4: Live Applications Studio
 
-`/live-apps/` now lets visitors **click and interact with six web demos inside the portfolio**. Each demo can also open in its own full browser tab. The app studio supports simulated desktop and mobile viewport sizes.
+`/live-apps/` now lets visitors **click and interact with four web demos inside the portfolio**. Each demo can also open in its own full browser tab. The app studio supports simulated desktop and mobile viewport sizes.
 
 | Public link after deployment | What the visitor can actually do | Transparency |
 |---|---|---|
 | `/apps/drone-operations/` | Search asset/spare/approval records, add example entries, approve, update sample quantities, export CSV | Frontend reconstruction using synthetic data, **not** the original Laravel server |
-| `/apps/procurement-platform/` | Explore PO/product/goods-movement examples, add entries, export | Synthetic frontend reconstruction |
-| `/apps/lubricant-inventory/` | Browse synthetic oil/inventory/transaction records and exports | Synthetic frontend reconstruction |
 | `/apps/product-api-explorer/` | Fetch the public Fake Store API, filter, sort, search and inspect products | New interactive preview based on the original API use; clearly marked offline fallback |
 | `/apps/tic-tac-toe/` | Play against minimax computer opponent | New recreation inspired by the public game repository |
 | `/apps/rock-paper-scissors/` | Play rounds against a simulated opponent | New recreation inspired by the public game repository |
@@ -30,8 +28,8 @@ When you deploy an **actual working original app**, set its verified HTTPS URL u
 1. Personal introduction and cinematic hero.
 2. Professional Career Journey — Pertamina Lubricants → Asian Agri → Dharma Satya Nusantara; **Merch – Specialist is omitted**.
 3. Technical capabilities.
-4. Project Universe with eight detailed case studies and wormhole animation.
-5. **Web Applications** — launch six functional clickable demonstrations or enter `/live-apps/`.
+4. Project Universe with six detailed case studies and wormhole animation.
+5. **Web Applications** — launch four functional clickable demonstrations or enter `/live-apps/`.
 6. **Model Playground** — `/playground/` with TF-IDF over sample texts, browser segmentation thresholding, image characteristics, and hypothetical basketball probability.
 7. Contact and professional links.
 
@@ -58,7 +56,7 @@ All HTML/JS/CSS for the website and demos is in `public/` so no npm, Composer, P
 py -m unittest discover -s tests -v
 ```
 
-The test suite checks original sections and 8 case studies, six app routes, linked assets, rendering structure, demo code paths and secure same-origin iframe deployment configuration. **Automated structural tests are not a replacement for visual/manual browser QA**, which must be done before production.
+The test suite checks original sections and 6 case studies, four app routes, linked assets, rendering structure, demo code paths and secure same-origin iframe deployment configuration. **Automated structural tests are not a replacement for visual/manual browser QA**, which must be done before production.
 
 ## GitHub & Vercel
 
@@ -95,9 +93,9 @@ Vercel redeploys on Git push once connected. This ZIP is not itself a published 
 cosmic-portfolio/
 ├── public/
 │   ├── index.html                         # profile → career → projects → web apps → model lab
-│   ├── projects/*/index.html              # 8 project case studies, embeds where applicable
+│   ├── projects/*/index.html              # 6 project case studies, embeds where applicable
 │   ├── live-apps/index.html               # application studio with iframe + viewport toggle
-│   ├── apps/*/index.html                  # 6 browser-only usable web demonstrations
+│   ├── apps/*/index.html                  # 4 browser-only usable web demonstrations
 │   ├── playground/index.html              # four distinct ML/data browser experiments
 │   └── assets/
 │       ├── live-apps.js, live-center.js, live-apps.css
@@ -119,7 +117,7 @@ cosmic-portfolio/
 
 - Edit job roles and period in `career_data.json`, then `py update_career.py`. Do not make up employment dates.
 - Edit project case studies in `public/assets/projects.js`, and project SEO templates in `build_pages.py` when modifying titles/slugs.
-- Edit the six apps and attach real hosted app URLs in `public/assets/live-apps.js`. Keep verified project links, never invent or auto-guess actual deployment addresses.
+- Edit the four apps and attach real hosted app URLs in `public/assets/live-apps.js`. Keep verified project links, never invent or auto-guess actual deployment addresses.
 - Never include internal data, employee details, credentials, real financial transactions, or private training sets.
 - Portfolio 2D Canvas wormhole/space effects deliberately do not include copyright-protected Star Wars assets.
 - Before going live, test desktop/mobile manually and check external-API handling, iframe/CSP headers, performance and reduced-motion accessibility.

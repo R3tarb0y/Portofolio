@@ -8,7 +8,7 @@ $ErrorActionPreference = 'Stop'
 $Root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $Destination = [System.IO.Path]::GetFullPath($Destination)
 New-Item -ItemType Directory -Force -Path $Destination | Out-Null
-$apps = @('Drone-Operation','OC-Jaya','pertamina-lube-app')
+$apps = @('Drone-Operation')
 foreach ($name in $apps) {
   $target = Join-Path $Destination $name
   if (-not (Test-Path $target)) {

@@ -5,14 +5,12 @@ Di V4, folder `public/apps/` berisi **rekonstruksi antarmuka interaktif** dengan
 Berikut repositori PHP/Laravel yang memiliki fitur lebih kompleks berdasarkan route publik:
 
 - `https://github.com/R3tarb0y/Drone-Operation` — aset drone, sparepart, request/approval, budget & reports.
-- `https://github.com/R3tarb0y/OC-Jaya` — procurement (PO), product catalog, inbound/outbound goods.
-- `https://github.com/R3tarb0y/pertamina-lube-app` — pencatatan oil, inventory, barcode dan export.
 
 ## Tiga jenis 'live' yang sengaja dibedakan
 
 | Mode | Bisa diklik? | Butuh PHP/database? | Sudah disediakan dalam ZIP? |
 |---|---|---|---|
-| Preview rekonstruksi | Ya | Tidak | Ya, enam preview di `/live-apps/` |
+| Preview rekonstruksi | Ya | Tidak | Ya, empat preview di `/live-apps/` |
 | Aplikasi web asli berfungsi | Ya | Untuk Laravel: ya | Belum, perlu deploy repo asli satu per satu |
 | Model ML asli | Ya, setelah API aktif | Backend model/weights | Kerangka adapter backend tersedia, bobot model belum |
 
@@ -50,10 +48,8 @@ Aplikasi asli bisa memasang `X-Frame-Options: DENY` atau CSP `frame-ancestors`, 
 
 ## Halaman demo publik yang langsung bisa diakses begitu portofolio V4 dideploy
 
-- `/live-apps/` — studio 6 aplikasi, frame desktop/mobile dan link source.
+- `/live-apps/` — studio 4 aplikasi, frame desktop/mobile dan link source.
 - `/apps/drone-operations/` — sample asset/spare/request, tambah catatan, approve, export CSV.
-- `/apps/procurement-platform/` — sample PO/product/movement, cari, tambah, export.
-- `/apps/lubricant-inventory/` — sample oil/inventory/transaction.
 - `/apps/product-api-explorer/` — memanggil Fake Store API jika online; fallback sampel jelas.
 - `/apps/tic-tac-toe/` — permainan melawan computer AI algoritmis sederhana.
 - `/apps/rock-paper-scissors/` — permainan melawan pilihan acak.
