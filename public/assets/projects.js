@@ -1,8 +1,34 @@
 /** Single source of truth. Names shown here do not rename the GitHub repositories. */
 export const projects = [
   {
+    slug: 'golden-eye', name: 'Golden Eye', short: 'Helps auditors spot photos that may have been reused across different operational records.',
+    kicker: 'FEATURED · AUDIT ANALYTICS', type: 'systems', theme: 'amber', number: '01', symbol: '◉',
+    tagline: 'When does the same photo tell two different stories?',
+    intro: 'Golden Eye compares photo evidence across records and brings possible matches into a dashboard for review.',
+    problem: 'Two records can look unrelated in a spreadsheet yet share the same photo. Checking every pair by hand makes it easy to miss a match.',
+    solution: 'A Python pipeline extracts image features, compares candidates and joins matches with their operational context in PostgreSQL. Reviewers can inspect the evidence before deciding whether a match needs follow-up.',
+    features: ['Image similarity matching', 'Record context and validation checks', 'Dash dashboard and audit reports', 'Job monitoring through a control center'],
+    stack: ['Python', 'PostgreSQL', 'Dash', 'Computer Vision'],
+    note: 'A similar image is a lead, not a finding. The public case study links to source code only, without operational photos or audit records.',
+    github: 'https://github.com/R3tarb0y/Golden-Eye-Reused', demo: null,
+    highlights: [{value:'01',label:'COMPARE PHOTOS'},{value:'02',label:'CHECK CONTEXT'},{value:'03',label:'REVIEW EVIDENCE'}]
+  },
+  {
+    slug: 'vera', name: 'Vera', short: 'Turns door schedules and drawings into a draft Excel quotation, with a review step before pricing.',
+    kicker: 'FEATURED · DOCUMENT AUTOMATION', type: 'systems', theme: 'emerald', number: '02', symbol: '▤',
+    tagline: 'A missing dimension is not a zero.',
+    intro: 'Vera gives estimators a workspace to check dimensions against drawings, confirm components and prepare a quotation.',
+    problem: 'A door schedule and a drawing can disagree. If a missing value becomes zero during spreadsheet entry, a quote can look complete while leaving out a cost.',
+    solution: 'Vera extracts candidate values from documents and keeps unknowns blank. An estimator reviews the evidence, confirms the components and exports a draft Excel quotation.',
+    features: ['PDF and drawing schedule extraction', 'Dimension checks against source evidence', 'Component pricing after review', 'Excel quotation export'],
+    stack: ['Python', 'pdfplumber', 'SQLite', 'openpyxl'],
+    note: 'The public repository starts with an empty workspace. Client drawings, price lists and historical quotations are excluded.',
+    github: 'https://github.com/R3tarb0y/Vera', demo: null,
+    highlights: [{value:'01',label:'EXTRACT DATA'},{value:'02',label:'VERIFY ITEMS'},{value:'03',label:'DRAFT QUOTE'}]
+  },
+  {
     slug: 'visionseg-lab', playground: 'segmentation', name: 'VisionSeg Lab', short: 'Exploring YOLO instance segmentation and TensorFlow U-Net semantic segmentation.',
-    kicker: 'COMPUTER VISION · RESEARCH', type: 'ai', theme: 'cyan', number: '01', symbol: '◎',
+    kicker: 'COMPUTER VISION · RESEARCH', type: 'ai', theme: 'cyan', number: '03', symbol: '◎',
     tagline: 'Giving pixels a purpose.',
     intro: 'A reproducible segmentation research workflow spanning dataset validation, model training, hyperparameter tuning, inference, and evaluation.',
     problem: 'Image segmentation experiments need consistent data preparation, fair evaluation, and repeatable training to produce useful findings.',
@@ -15,7 +41,7 @@ export const projects = [
   },
   {
     slug: 'semantic-search', playground: 'search', name: 'Semantic Quran Search', short: 'A text-retrieval pipeline exploring TF-IDF, IndoBERT and translation.',
-    kicker: 'NATURAL LANGUAGE PROCESSING', type: 'ai', theme: 'violet', number: '02', symbol: '✳',
+    kicker: 'NATURAL LANGUAGE PROCESSING', type: 'ai', theme: 'violet', number: '04', symbol: '✳',
     tagline: 'Searching beyond keywords.',
     intro: 'An exploratory search workflow for Quran text, translation, and tafsir, with classical and neural retrieval approaches.',
     problem: 'Keyword matching alone may miss relevant passages when users phrase questions differently from the indexed text.',
@@ -28,7 +54,7 @@ export const projects = [
   },
   {
     slug: 'drone-operations', name: 'Drone Operations', short: 'A Laravel-based operations system for assets, spare parts, approval workflows, and budgets.',
-    kicker: 'ENTERPRISE SOFTWARE', type: 'systems', theme: 'orange', number: '03', symbol: '⌘',
+    kicker: 'ENTERPRISE SOFTWARE', type: 'systems', theme: 'orange', number: '05', symbol: '⌘',
     tagline: 'Operations, organized.',
     intro: 'A web application bringing operational workflows into one connected environment, with inventory, requests, transfer records and reports.',
     problem: 'Operational processes become hard to follow when asset records, stock movements, and approval decisions live in disconnected places.',
@@ -41,7 +67,7 @@ export const projects = [
   },
   {
     slug: 'food-classifier', playground: 'food', name: 'Indonesian Food Classifier', short: 'A computer vision study using a Keras classification model and training logs.',
-    kicker: 'MACHINE LEARNING · EXPERIMENT', type: 'ai', theme: 'rose', number: '04', symbol: '✧',
+    kicker: 'MACHINE LEARNING · EXPERIMENT', type: 'ai', theme: 'rose', number: '06', symbol: '✧',
     tagline: 'Learning patterns through images.',
     intro: 'An image-classification experiment exploring Indonesian food recognition with Keras and a notebook-driven research process.',
     problem: 'Visual classification models require documented datasets, training behavior, and evaluation before they are useful outside a notebook.',
@@ -54,7 +80,7 @@ export const projects = [
   },
   {
     slug: 'basketball-prediction', playground: 'basketball', name: 'Basketball Prediction Research', short: 'A notebook-based exploration of IBL basketball prediction data.',
-    kicker: 'DATA SCIENCE · EXPLORATION', type: 'explorations', theme: 'indigo', number: '05', symbol: '◉',
+    kicker: 'DATA SCIENCE · EXPLORATION', type: 'explorations', theme: 'indigo', number: '07', symbol: '◉',
     tagline: 'Finding signals in sports data.',
     intro: 'A data science notebook project focused on prediction-oriented analysis for Indonesian basketball.',
     problem: 'Sports results contain many variables, and useful prediction requires careful data preparation and evaluation.',
@@ -67,7 +93,7 @@ export const projects = [
   },
   {
     slug: 'product-api-explorer', name: 'Product API Explorer', short: 'A simple frontend exercise rendering product information from a public REST API.',
-    kicker: 'FRONTEND · EXPLORATION', type: 'explorations', theme: 'blue', number: '06', symbol: '◇',
+    kicker: 'FRONTEND · EXPLORATION', type: 'explorations', theme: 'blue', number: '08', symbol: '◇',
     tagline: 'Small experiments. Strong foundations.',
     intro: 'A focused frontend exercise in fetching and rendering external product records using vanilla JavaScript.',
     problem: 'A useful web interface needs to transform JSON data into understandable content.',

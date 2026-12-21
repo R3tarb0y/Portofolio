@@ -104,7 +104,7 @@ git commit -m "chore: add production sitemap"
 git push
 ```
 
-Sitemap akan berisi homepage, 6 proyek, 4 demo, Live Apps Studio, dan Model Playground. Ganti placeholder dengan URL Vercel sebenarnya.
+Sitemap akan berisi homepage, 8 proyek, 4 demo, Live Apps Studio, dan Model Playground. Ganti placeholder dengan URL Vercel sebenarnya.
 
 ## Langkah 8 — Menayangkan Laravel asli (opsional, terpisah dari Vercel)
 

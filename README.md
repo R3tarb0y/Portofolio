@@ -6,7 +6,7 @@ See [`DEPLOY_V5_LANGKAH_DEMI_LANGKAH.md`](DEPLOY_V5_LANGKAH_DEMI_LANGKAH.md) for
 
 Personal engineering portfolio for **Muhammad Reza Putra Anisi** · [GitHub](https://github.com/R3tarb0y) · [LinkedIn](https://www.linkedin.com/in/muhammad-reza-putra-anisi-304b671ba/)
 
-A cinematic static website with personal story, career timeline, six GitHub project case studies, wormhole navigation, **four interactive web-application previews**, and **four browser-based AI/data playground experiments**.
+A cinematic static website with personal story, career timeline, eight GitHub project case studies, wormhole navigation, **four interactive web-application previews**, and **four browser-based AI/data playground experiments**.
 
 ## New in V4: Live Applications Studio
 
@@ -28,7 +28,7 @@ When you deploy an **actual working original app**, set its verified HTTPS URL u
 1. Personal introduction and cinematic hero.
 2. Professional Career Journey — Pertamina Lubricants → Asian Agri → Dharma Satya Nusantara; **Merch – Specialist is omitted**.
 3. Technical capabilities.
-4. Project Universe with six detailed case studies and wormhole animation.
+4. Project Universe with eight detailed case studies and wormhole animation.
 5. **Web Applications** — launch four functional clickable demonstrations or enter `/live-apps/`.
 6. **Model Playground** — `/playground/` with TF-IDF over sample texts, browser segmentation thresholding, image characteristics, and hypothetical basketball probability.
 7. Contact and professional links.
@@ -56,7 +56,7 @@ All HTML/JS/CSS for the website and demos is in `public/` so no npm, Composer, P
 py -m unittest discover -s tests -v
 ```
 
-The test suite checks original sections and 6 case studies, four app routes, linked assets, rendering structure, demo code paths and secure same-origin iframe deployment configuration. **Automated structural tests are not a replacement for visual/manual browser QA**, which must be done before production.
+The test suite checks original sections and 8 case studies, four app routes, linked assets, rendering structure, demo code paths and secure same-origin iframe deployment configuration. **Automated structural tests are not a replacement for visual/manual browser QA**, which must be done before production.
 
 ## GitHub & Vercel
 
@@ -93,7 +93,7 @@ Vercel redeploys on Git push once connected. This ZIP is not itself a published 
 cosmic-portfolio/
 ├── public/
 │   ├── index.html                         # profile → career → projects → web apps → model lab
-│   ├── projects/*/index.html              # 6 project case studies, embeds where applicable
+│   ├── projects/*/index.html              # 8 project case studies, embeds where applicable
 │   ├── live-apps/index.html               # application studio with iframe + viewport toggle
 │   ├── apps/*/index.html                  # 4 browser-only usable web demonstrations
 │   ├── playground/index.html              # four distinct ML/data browser experiments

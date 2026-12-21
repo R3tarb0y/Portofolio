@@ -9,6 +9,8 @@ import re
 
 ROOT = Path(__file__).resolve().parent / "public"
 DATA = [
+    ('golden-eye', 'Golden Eye', 'Image similarity and operational context for audit evidence review.'),
+    ('vera', 'Vera', 'A drawing review and pricing workspace for draft Excel quotations.'),
     ('visionseg-lab', 'VisionSeg Lab', 'A YOLO and U-Net image-segmentation research pipeline.'),
     ('semantic-search', 'Semantic Quran Search', 'TF-IDF and IndoBERT retrieval research.'),
     ('drone-operations', 'Drone Operations', 'Asset, stock, approval and budget management.'),

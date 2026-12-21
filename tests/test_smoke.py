@@ -22,12 +22,15 @@ class PortfolioSmokeTests(unittest.TestCase):
     def test_config_valid_json(self):
         for name in ['vercel.json','manifest.webmanifest']:
             self.assertIsInstance(json.loads(((PROJECT if name == 'vercel.json' else ROOT)/name).read_text(encoding='utf-8')), dict)
-    def test_six_projects_and_routes(self):
+    def test_eight_projects_and_routes(self):
         source = (ROOT/'assets/projects.js').read_text(encoding='utf8')
         project_slugs = re.findall(r"slug: '([a-z0-9-]+)'", source)
-        self.assertEqual(len(project_slugs),6)
-        self.assertEqual(len(set(project_slugs)),6)
+        self.assertEqual(len(project_slugs),8)
+        self.assertEqual(len(set(project_slugs)),8)
         self.assertEqual(set(project_slugs), {p.parent.name for p in (ROOT/'projects').glob('*/index.html')})
+        self.assertEqual(project_slugs[:2], ['golden-eye', 'vera'])
+        for repo in ('Golden-Eye-Reused', 'Vera'):
+            self.assertIn('https://github.com/R3tarb0y/' + repo + "'", source)
         for slug in project_slugs:
             html = ROOT/'projects'/slug/'index.html'
             self.assertTrue(html.exists(),slug)
@@ -45,8 +48,8 @@ class PortfolioSmokeTests(unittest.TestCase):
                     if path: self.assertTrue((ROOT/path.lstrip('/')).exists(),(html.name,url))
     def test_no_demo_fabrications(self):
         source=(ROOT/'assets/projects.js').read_text(encoding='utf8')
-        self.assertEqual(source.count('demo: null'),6)
-        self.assertEqual(source.count('https://github.com/R3tarb0y/'),6)
+        self.assertEqual(source.count('demo: null'),8)
+        self.assertEqual(source.count('https://github.com/R3tarb0y/'),8)
     def test_site_header(self):
         html=(ROOT/'index.html').read_text(encoding='utf8')
         for section in ['profile','journey','capabilities','projects','live-lab','contact','warp-overlay','warp-canvas']:
